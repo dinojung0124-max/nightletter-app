@@ -1,6 +1,6 @@
 # Privacy policy (Nightletter)
 
-Last updated: 2026-11-03 · Contact: dinojung0124@gmail.com
+Last updated: 2026-12-09 · Contact: dinojung0124@gmail.com
 
 > This is an English translation. If it differs from the Korean original, the Korean original prevails.
 
@@ -34,7 +34,7 @@ Nightletter **only reads** records stored in Android's **Health Connect**. It ne
 It reads only the items you allow on Health Connect's permission screen, and you can withdraw that permission at any time in Health Connect settings.
 Several apps (watches, bands, workout apps, and so on) can save records to Health Connect. For each type of data, the app uses records from **one app you choose** (you can change this in Settings › Data sources).
 
-The 20 Health Connect permissions below are the only ones the app requests. Sleep and heart rate are required; the rest are optional.
+The 19 Health Connect permissions below are the only ones the app requests. Sleep and heart rate are required; the rest are optional.
 
 | Item | Required / optional | Purpose |
 |---|---|---|
@@ -47,7 +47,7 @@ The 20 Health Connect permissions below are the only ones the app requests. Slee
 | Steps | Optional | Activity level and daily rhythm |
 | Exercise records (type, duration) | Optional | Exercise cards |
 | Exercise route (route location and altitude) | Optional | Place insights (if turned on) |
-| Workout speed and step cadence | Optional | Exercise intensity and efficiency analysis |
+| Workout speed | Optional | Exercise intensity and efficiency analysis |
 | Workout distance, calories burned (total and active), elevation gained | Optional | Exercise cards, training load |
 | VO2 max | Optional | Exercise cards |
 | Height, weight | Optional | Reference comparisons (birth year and sex are entered in the app) |
