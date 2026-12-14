@@ -1,0 +1,23 @@
+:root{--bg:#100e20;--card:#1c1933;--text:#ece9f7;--muted:#a49dc4;--accent:#8b7fd4;--accent2:#5fb8a6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid #2a2650;position:sticky;top:0;background:rgba(16,14,32,.92);backdrop-filter:blur(6px)}
+.brand{font-size:20px;font-weight:700;color:var(--text)}
+.site-header nav a{margin-left:18px;color:var(--muted)}
+.wrap{max-width:780px;margin:0 auto;padding:36px 20px 60px}
+h1{font-size:32px;line-height:1.35;margin:8px 0 24px}
+h2{font-size:24px;margin:40px 0 12px;color:#d9d3ff}
+h3{font-size:19px;margin:28px 0 8px}
+img{max-width:100%;border-radius:14px;margin:18px 0}
+blockquote{background:var(--card);border-left:4px solid var(--accent);margin:20px 0;padding:14px 20px;border-radius:0 12px 12px 0}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid #332e5e;padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#241f4a}
+.post-meta{color:var(--muted);font-size:14px}
+.disclaimer{color:var(--muted);font-size:13.5px}
+.post-card{background:var(--card);border:1px solid #2a2650;border-radius:16px;padding:22px 24px;margin:18px 0}
+.post-card h2{margin:0 0 8px;font-size:21px}
+.post-card p{color:var(--muted);margin:0}
+.site-footer{border-top:1px solid #2a2650;padding:26px 24px;color:var(--muted);font-size:14px;text-align:center}
+hr{border:none;border-top:1px solid #2a2650;margin:36px 0}

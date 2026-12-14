@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'ko' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Nightletter</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}">🌙 Nightletter</a>
+  <nav>
+    <a href="{{ '/blog/ko/' | relative_url }}">블로그</a>
+    <a href="{{ '/blog/en/' | relative_url }}">Blog</a>
+    <a href="{{ '/privacy-ko' | relative_url }}">개인정보처리방침</a>
+  </nav>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <p>Nightletter — 수면 기록을 아침 편지로 정리해 주는 안드로이드 앱 · An Android app that turns your sleep records into a morning letter.</p>
+  <p>문의 · Contact: dinojung0124@gmail.com</p>
+</footer>
+</body>
+</html>
