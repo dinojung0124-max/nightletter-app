@@ -28,15 +28,11 @@ The sensors aren't wrong; the algorithms translating signal into sleep differ. H
 
 Fitbit gives the most. Over 410,000 heart-rate samples in 20 days, nearly one per second. It was also the only one writing skin temperature, and it logged the most exercise sessions (11). HRV, though, comes as a single nightly summary.
 
-Oura is strong on HRV: 1,677 RMSSD samples, so you can see how it moved through the night. Sleep stages are dense too. But heart rate is only 1,789 samples — a two-hundredth of Fitbit's — and steps arrive as one daily summary.
+Oura is strong on HRV: 1,677 RMSSD samples, so you can see how it moved through the night. Sleep stages are dense too. But heart rate is only 1,789 samples — a two-hundredth of Fitbit's.
 
 Garmin sits in the middle: 6,342 heart-rate samples and reasonable sleep stages. But it writes no HRV to Health Connect at all. You can see HRV status in Garmin's own app; no other app can read it.
 
 The Apple Watch doesn't touch Health Connect. Nothing crosses to Android, so comparing it means exporting Apple Health data separately. Its staging is the most conservative about wakefulness, which is why its sleep totals run short.
-
-## The multi-device trap
-
-One more thing: wear several devices and your step count gets summed. Each device said 4,800–6,700 steps a day; the combined value was several times that.
 
 Simultaneous-wear data lies to you unless you split it by source. That's why Nightletter, the app I make, reads Health Connect records per source. (Full disclosure: I'm its developer.)
 
