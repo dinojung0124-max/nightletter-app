@@ -38,6 +38,10 @@ Wake time spreads the other way: Oura was last to wake on 14 of 19 nights. Earli
 
 The sleep midpoint, though — halfway between onset and wake — stayed within 16 minutes across devices. The ends spread but the middle holds, so for timing the midpoint is the sturdiest metric.
 
+![Who calls sleep onset first — same-night comparison](/nightletter-app/assets/img/chart-onset-en.svg)
+
+Each dot is one night; the thick bar is the mean. Oura calls onset 9 minutes before the nightly mean and Fitbit 4 minutes before, while Garmin and Apple Watch call it 8–9 minutes after. Wake time flips: Oura wakes 11 minutes after the mean, Apple Watch 15 minutes before.
+
 ![Sleep onset and wake times](/nightletter-app/assets/img/chart-timing.svg)
 
 HRV was the surprise. RMSSD averaged Oura 44.5, Apple Watch 42.3, Fitbit 41.4 ms, correlating around 0.99. Raw signals like heart rate and HRV move together even when the sleep staging doesn't.
