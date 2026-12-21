@@ -24,6 +24,18 @@ permalink: /blog/ko/health-connect-wearables/
 
 센서가 틀린 게 아니라, 신호를 수면으로 번역하는 알고리즘이 다른 겁니다. 심박은 기기마다 59~62bpm, 상관 0.95~0.99로 거의 같이 움직였거든요.
 
+![애플워치 대비 같은 밤 평균 차이](/nightletter-app/assets/img/chart-divergence.svg)
+
+![기기별 수면 단계 구성](/nightletter-app/assets/img/chart-composition.svg)
+
+잠든 시각과 깬 시각도 기기마다 평균 23~35분씩 벌어집니다. 다만 수면 중간점, 즉 잠든 시각과 깬 시각의 한가운데는 기기별 평균 16분 안으로 모였어요. 수면 타이밍을 보려면 중간점이 제일 견고한 지표인 셈입니다.
+
+![입면·기상 시각 비교](/nightletter-app/assets/img/chart-timing.svg)
+
+의외였던 건 HRV입니다. RMSSD 기준으로 오우라 44.5, 애플워치 42.3, 핏빗 41.4ms로 꽤 잘 맞았고 상관도 0.99였어요. 심박과 HRV 같은 원측정은 기기가 달라도 같은 방향으로 움직입니다.
+
+![수면 중 심박과 HRV](/nightletter-app/assets/img/chart-vitals.svg)
+
 ## 헬스 커넥트 관점에서는 어떤 기기가 유리할까
 
 정보를 제일 많이 주는 건 핏빗입니다. 심박 샘플이 20일 동안 41만 개 넘게 들어왔어요. 거의 초 단위입니다. 피부온도도 핏빗만 써줬고, 운동 세션도 11건으로 제일 많았습니다. 다만 HRV는 밤에 한 번, 요약값만 줍니다.

@@ -24,6 +24,18 @@ Deep sleep was Oura 85, Garmin 82, Fitbit 64, Apple Watch 43 minutes — a twofo
 
 The sensors aren't wrong; the algorithms translating signal into sleep differ. Heart rate sat at 59–62 bpm across devices, correlating at 0.95–0.99.
 
+![Mean same-night difference versus Apple Watch](/nightletter-app/assets/img/chart-divergence.svg)
+
+![Sleep stage composition by device](/nightletter-app/assets/img/chart-composition.svg)
+
+Sleep onset and wake times also spread by 23–35 minutes on average. The sleep midpoint, though — halfway between onset and wake — stayed within 16 minutes across devices. For timing, the midpoint is the sturdiest metric.
+
+![Sleep onset and wake times](/nightletter-app/assets/img/chart-timing.svg)
+
+HRV was the surprise. RMSSD averaged Oura 44.5, Apple Watch 42.3, Fitbit 41.4 ms, correlating around 0.99. Raw signals like heart rate and HRV move together even when the sleep staging doesn't.
+
+![Sleep heart rate and HRV](/nightletter-app/assets/img/chart-vitals.svg)
+
 ## Which device is best through Health Connect?
 
 Fitbit gives the most. Over 410,000 heart-rate samples in 20 days, nearly one per second. It was also the only one writing skin temperature, and it logged the most exercise sessions (11). HRV, though, comes as a single nightly summary.
