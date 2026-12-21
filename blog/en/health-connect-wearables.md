@@ -118,7 +118,7 @@ The sensors aren't wrong; the algorithms translating signal into sleep differ. G
 - **Read heart rate within one device too.** The shape matches, but the dial sits a few bpm apart.
 - **Use the midpoint for sleep timing.** It moves far less than onset or wake time.
 - **Compare HRV only within the same math.** RMSSD and SDNN are different numbers.
-- **If you wear several devices, pick one source.** Mixing them misleads you. Steps, for example, were 4,800–6,700 a day per device, but the merged total came out several times higher.
+- **If you wear several devices, pick one source.** Unless you split the data by source, it will mislead you.
 
 That's why Nightletter, the app I make, reads Health Connect records per source. (Full disclosure: I'm its developer.)
 
