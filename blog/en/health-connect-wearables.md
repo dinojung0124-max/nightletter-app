@@ -52,9 +52,11 @@ Splitting by sleep stage shows whether each device's staging carries the expecte
 
 ![Heart rate and HRV by stage](/nightletter-app/assets/img/chart-stage-vitals-en.svg)
 
-All three devices show the lowest heart rate in deep sleep (58–60 bpm), rising through light sleep and REM to awake. REM heart rate sitting 3–4 bpm above deep is common to all three. The staging disagrees across devices, but "deep is slow, REM is faster" holds inside each device's own calls.
+All four devices show the lowest heart rate in deep sleep (58–60 bpm), rising through light sleep to REM. REM heart rate sitting 3–4 bpm above deep is common to all. The staging disagrees across devices, but "deep is slow, REM is faster" holds inside each device's own calls.
 
-Fitbit's higher heart rate shows up mostly in light, REM, and awake; in deep sleep it nearly matches Oura (59.5 vs 59.3 bpm). Garmin read lowest at every stage.
+Fitbit's higher heart rate shows up mostly in light, REM, and awake; in deep sleep it nearly matches Oura (59.5 vs 59.3 bpm). Garmin read lowest at every stage. Apple Watch sat near Oura (deep 59.0, REM 61.7 bpm), except its awake heart rate (60.6 bpm) came out lower than the others — it counts awakenings most often, so light arousals likely pull its awake average down.
+
+Apple Watch HRV (SDNN) by stage ran deep 46.5, light 48.7, REM 44.3 ms — the REM dip matches Oura's direction — but awake was highest at 57.9 ms. SDNN grows with the measurement window, so longer awake stretches can inflate it. One more reason not to mix it with RMSSD.
 
 Only Oura lets you see HRV by stage — Fitbit gives one nightly summary and Garmin writes no HRV to Health Connect. Oura's RMSSD ran deep 49.8, light 46.7, awake 43.5, REM 34.9 ms: parasympathetic dominance in deep sleep, sympathetic tilt in REM. Textbook physiology, visible in a ring's data.
 
