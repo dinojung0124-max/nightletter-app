@@ -24,11 +24,19 @@ Deep sleep was Oura 85, Garmin 82, Fitbit 64, Apple Watch 43 minutes — a twofo
 
 The sensors aren't wrong; the algorithms translating signal into sleep differ. Heart rate sat at 59–62 bpm across devices, correlating at 0.95–0.99.
 
+Heart rate has its own habits, though. Paired night by night, Fitbit read highest — on average 3.5 bpm above Oura and 4.5 bpm above Garmin, while Oura and Garmin stayed within 1–2 bpm of each other. A correlation above 0.95 means the ups and downs move together, not that the absolute values match. Fitbit gets the shape right with its dial sitting a few bpm high. So heart rate, too, is better read within one device — higher or lower than your usual — than compared across devices.
+
 ![Mean same-night difference versus Apple Watch](/nightletter-app/assets/img/chart-divergence.svg)
 
 ![Sleep stage composition by device](/nightletter-app/assets/img/chart-composition.svg)
 
-Sleep onset and wake times also spread by 23–35 minutes on average. The sleep midpoint, though — halfway between onset and wake — stayed within 16 minutes across devices. For timing, the midpoint is the sturdiest metric.
+Sleep onset and wake times also spread by 23–35 minutes on average, and who calls onset first has a clear pattern.
+
+Oura called sleep onset earliest. On 13 of 19 nights it was first to say I'd fallen asleep; Fitbit took the rest, and Garmin and Apple Watch were never first. Paired night by night, Oura's onset averaged 17 minutes earlier than Apple Watch and 23 minutes earlier than Garmin, and Fitbit averaged 15 minutes earlier than Apple Watch. Oura and Fitbit sat within 3 minutes of each other.
+
+Wake time spreads the other way: Oura was last to wake on 14 of 19 nights. Earliest onset, latest wake — Oura draws the widest sleep window. Structurally, Oura and Fitbit open their sessions with an awake stage while Apple Watch and Garmin start directly in a sleep stage, which seems to stretch both ends of the window.
+
+The sleep midpoint, though — halfway between onset and wake — stayed within 16 minutes across devices. The ends spread but the middle holds, so for timing the midpoint is the sturdiest metric.
 
 ![Sleep onset and wake times](/nightletter-app/assets/img/chart-timing.svg)
 
