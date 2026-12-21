@@ -58,6 +58,8 @@ permalink: /blog/ko/health-connect-wearables/
 
 애플워치 HRV(SDNN)도 단계별로 보면 깊은잠 46.5, 얕은잠 48.7, REM 44.3ms로 REM에서 낮아지는 방향은 오우라와 같지만, 깨어 있음이 57.9ms로 제일 높게 나왔습니다. SDNN은 측정 구간이 길수록 커지는 지표라, 각성 구간에서 길게 재면 값이 부풀 수 있어요. RMSSD와 섞어 읽으면 안 되는 이유가 하나 더 늘었습니다.
 
+![단계별 HRV — RMSSD와 SDNN](/nightletter-app/assets/img/chart-hrv-stage-ko.svg)
+
 HRV를 단계별로 볼 수 있는 건 오우라뿐입니다. 핏빗은 밤 요약값 하나, 가민은 헬스 커넥트에 HRV를 안 써주니까요. 오우라 RMSSD는 깊은잠 49.8, 얕은잠 46.7, 깨어 있음 43.5, REM 34.9ms 순이었습니다. 깊은잠에서 부교감신경이 우세해 HRV가 높고, REM에서는 교감신경 쪽으로 기울어 HRV가 떨어지는, 교과서 그대로의 패턴이에요.
 
 ![수면 중 심박과 HRV](/nightletter-app/assets/img/chart-vitals.svg)

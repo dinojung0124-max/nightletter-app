@@ -58,6 +58,8 @@ Fitbit's higher heart rate shows up mostly in light, REM, and awake; in deep sle
 
 Apple Watch HRV (SDNN) by stage ran deep 46.5, light 48.7, REM 44.3 ms — the REM dip matches Oura's direction — but awake was highest at 57.9 ms. SDNN grows with the measurement window, so longer awake stretches can inflate it. One more reason not to mix it with RMSSD.
 
+![HRV by stage — RMSSD vs SDNN](/nightletter-app/assets/img/chart-hrv-stage-en.svg)
+
 Only Oura lets you see HRV by stage — Fitbit gives one nightly summary and Garmin writes no HRV to Health Connect. Oura's RMSSD ran deep 49.8, light 46.7, awake 43.5, REM 34.9 ms: parasympathetic dominance in deep sleep, sympathetic tilt in REM. Textbook physiology, visible in a ring's data.
 
 ![Sleep heart rate and HRV](/nightletter-app/assets/img/chart-vitals.svg)
