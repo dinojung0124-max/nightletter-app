@@ -11,7 +11,12 @@ Writing on sleep data, wearables, and the morning letter.
 
 <div class="post-card">
 <h2><a href="{{ '/blog/en/health-connect-wearables/' | relative_url }}">Reading sleep through Health Connect</a></h2>
-<p>2026-12-21 · Twenty nights with Oura, Fitbit, Garmin and Apple Watch at once — sleep totals and Health Connect data compared.</p>
+<p>2026-12-21 · How dense is the data Oura, Fitbit and Garmin hand to Health Connect — and what never makes it there.</p>
+</div>
+
+<div class="post-card">
+<h2><a href="{{ '/blog/en/same-night-different-sleep/' | relative_url }}">Same night, different sleep</a></h2>
+<p>2026-12-21 · Total sleep, deep sleep, and the stage at the same moment, compared across four devices.</p>
 </div>
 
 <div class="post-card">

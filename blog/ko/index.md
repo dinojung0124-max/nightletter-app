@@ -11,7 +11,12 @@ permalink: /blog/ko/
 
 <div class="post-card">
 <h2><a href="{{ '/blog/ko/health-connect-wearables/' | relative_url }}">헬스 커넥트로 수면을 읽어보면, 기기마다 주는 정보가 다르다</a></h2>
-<p>2026-12-21 · 오우라·핏빗·가민·애플워치를 동시에 차고 잔 20일. 수면시간 차이와 헬스 커넥트 정보량 비교.</p>
+<p>2026-12-21 · 오우라·핏빗·가민이 헬스 커넥트에 넘겨주는 데이터는 얼마나 촘촘하고, 무엇이 빠져 있나.</p>
+</div>
+
+<div class="post-card">
+<h2><a href="{{ '/blog/ko/same-night-different-sleep/' | relative_url }}">같은 밤, 기기들은 얼마나 같은 말을 할까</a></h2>
+<p>2026-12-21 · 같은 밤의 수면시간·깊은 잠·같은 순간의 단계를 네 기기끼리 견줘 봤다.</p>
 </div>
 
 <div class="post-card">
