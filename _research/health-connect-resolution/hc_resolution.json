@@ -1,0 +1,276 @@
+{
+ "오우라": {
+  "types": {
+   "ActiveCaloriesBurnedRecord": 22,
+   "DistanceRecord": 2,
+   "ExerciseSessionRecord": 2,
+   "HeartRateRecord": 22,
+   "HeartRateVariabilityRmssdRecord": 1677,
+   "SleepSessionRecord": 20,
+   "StepsRecord": 20
+  },
+  "sleep_nights": 20,
+  "first_sleep": "2026-12-01",
+  "stage_seg_min": {
+   "n": 551,
+   "min": 3.5,
+   "median": 10.0,
+   "share_5min_multiple": 0.97,
+   "stage_codes": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  "hr": {
+   "samples": 1789,
+   "median_gap_s": 300.0,
+   "p90_gap_s": 300.0,
+   "per_sleep_hour": 10.4,
+   "days": 20,
+   "per_day_median": 87.5,
+   "hours_with_data_share": 0.34,
+   "outside_sleep_samples": 112
+  },
+  "hrv": {
+   "n": 1677,
+   "per_night": 83.8,
+   "median_gap_min": 5.0
+  },
+  "StepsRecord": {
+   "n": 20,
+   "median_dur_min": 1200.0,
+   "max_dur_min": 1200.0
+  },
+  "DistanceRecord": {
+   "n": 2,
+   "median_dur_min": 12.0,
+   "max_dur_min": 13.0
+  },
+  "TotalCaloriesBurnedRecord": null,
+  "ActiveCaloriesBurnedRecord": {
+   "n": 22,
+   "median_dur_min": 1200.0,
+   "max_dur_min": 1200.0
+  },
+  "ElevationGainedRecord": null,
+  "SpeedRecord": null,
+  "SkinTemperatureRecord": null,
+  "ExerciseSessionRecord": {
+   "n": 2,
+   "median_dur_min": 12.0,
+   "max_dur_min": 13.0
+  },
+  "skin_deltas_per_night": null,
+  "exercise_types": {
+   "79": 2
+  },
+  "exercise_route": 0,
+  "exercise_keys": [
+   "clientId",
+   "clientVer",
+   "dev",
+   "e",
+   "eo",
+   "ex",
+   "id",
+   "method",
+   "modified",
+   "origin",
+   "s",
+   "so",
+   "type"
+  ]
+ },
+ "핏빗": {
+  "types": {
+   "DistanceRecord": 2514,
+   "ExerciseSessionRecord": 11,
+   "HeartRateRecord": 16634,
+   "HeartRateVariabilityRmssdRecord": 16,
+   "SkinTemperatureRecord": 20,
+   "SleepSessionRecord": 16,
+   "StepsRecord": 2511,
+   "TotalCaloriesBurnedRecord": 27982
+  },
+  "sleep_nights": 16,
+  "first_sleep": "2026-12-01",
+  "stage_seg_min": {
+   "n": 414,
+   "min": 1.0,
+   "median": 11.0,
+   "share_5min_multiple": 0.17,
+   "stage_codes": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  "hr": {
+   "samples": 417758,
+   "median_gap_s": 3.0,
+   "p90_gap_s": 3.0,
+   "per_sleep_hour": 1432.2,
+   "days": 17,
+   "per_day_median": 25400,
+   "hours_with_data_share": 0.78,
+   "outside_sleep_samples": 246705
+  },
+  "hrv": {
+   "n": 16,
+   "per_night": 1.0,
+   "median_gap_min": null
+  },
+  "StepsRecord": {
+   "n": 2511,
+   "median_dur_min": 1.0,
+   "max_dur_min": 1.0
+  },
+  "DistanceRecord": {
+   "n": 2514,
+   "median_dur_min": 1.0,
+   "max_dur_min": 1.0
+  },
+  "TotalCaloriesBurnedRecord": {
+   "n": 27982,
+   "median_dur_min": 1.0,
+   "max_dur_min": 1.0
+  },
+  "ActiveCaloriesBurnedRecord": null,
+  "ElevationGainedRecord": null,
+  "SpeedRecord": null,
+  "SkinTemperatureRecord": {
+   "n": 20,
+   "median_dur_min": 442.0,
+   "max_dur_min": 532.0
+  },
+  "ExerciseSessionRecord": {
+   "n": 11,
+   "median_dur_min": 18.2,
+   "max_dur_min": 34.5
+  },
+  "skin_deltas_per_night": 1.0,
+  "exercise_types": {
+   "79": 8,
+   "0": 2,
+   "56": 1
+  },
+  "exercise_route": 0,
+  "exercise_keys": [
+   "clientId",
+   "clientVer",
+   "dev",
+   "e",
+   "eo",
+   "ex",
+   "id",
+   "method",
+   "modified",
+   "origin",
+   "s",
+   "so",
+   "title",
+   "type"
+  ]
+ },
+ "가민": {
+  "types": {
+   "ActiveCaloriesBurnedRecord": 1,
+   "DistanceRecord": 14,
+   "ElevationGainedRecord": 35,
+   "ExerciseSessionRecord": 1,
+   "HeartRateRecord": 6206,
+   "SleepSessionRecord": 10,
+   "SpeedRecord": 1,
+   "StepsRecord": 1695,
+   "TotalCaloriesBurnedRecord": 21
+  },
+  "sleep_nights": 10,
+  "first_sleep": "2026-12-09",
+  "stage_seg_min": {
+   "n": 244,
+   "min": 1.0,
+   "median": 15.0,
+   "share_5min_multiple": 0.19,
+   "stage_codes": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  "hr": {
+   "samples": 6342,
+   "median_gap_s": 120.0,
+   "p90_gap_s": 120.0,
+   "per_sleep_hour": 30.0,
+   "days": 12,
+   "per_day_median": 584.5,
+   "hours_with_data_share": 0.77,
+   "outside_sleep_samples": 4092
+  },
+  "hrv": {
+   "n": 0,
+   "per_night": 0.0,
+   "median_gap_min": null
+  },
+  "StepsRecord": {
+   "n": 1695,
+   "median_dur_min": 1.0,
+   "max_dur_min": 1.0
+  },
+  "DistanceRecord": {
+   "n": 14,
+   "median_dur_min": 1440.0,
+   "max_dur_min": 1440.0
+  },
+  "TotalCaloriesBurnedRecord": {
+   "n": 21,
+   "median_dur_min": 1440.0,
+   "max_dur_min": 1440.0
+  },
+  "ActiveCaloriesBurnedRecord": {
+   "n": 1,
+   "median_dur_min": 23.7,
+   "max_dur_min": 23.7
+  },
+  "ElevationGainedRecord": {
+   "n": 35,
+   "median_dur_min": 0.1,
+   "max_dur_min": 0.5
+  },
+  "SpeedRecord": {
+   "n": 1,
+   "median_dur_min": 18.8,
+   "max_dur_min": 18.8
+  },
+  "SkinTemperatureRecord": null,
+  "ExerciseSessionRecord": {
+   "n": 1,
+   "median_dur_min": 23.7,
+   "max_dur_min": 23.7
+  },
+  "skin_deltas_per_night": null,
+  "exercise_types": {
+   "79": 1
+  },
+  "exercise_route": 0,
+  "exercise_keys": [
+   "clientId",
+   "clientVer",
+   "dev",
+   "e",
+   "eo",
+   "ex",
+   "id",
+   "method",
+   "modified",
+   "origin",
+   "s",
+   "so",
+   "type"
+  ]
+ }
+}
