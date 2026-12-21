@@ -15,7 +15,7 @@ Building a sleep app made me more curious about how records land in Health Conne
 **The short version first.**
 
 - **Raw measurements converge.** Heart rate and HRV moved together across devices (correlation 0.95–0.99).
-- **The translation into sleep diverges.** On the same night, total sleep differed by up to 64 minutes, and deep sleep by a factor of two.
+- **The translation into sleep diverges.** On the same night, total sleep differed by up to 64 minutes, and deep sleep by a factor of two. For any given 30 seconds, two devices named the same stage only about seven times in ten.
 - **What each device writes to Health Connect varies a lot.** One sends heart rate nearly every second; another sends no HRV at all.
 
 ## How I compared
@@ -93,6 +93,28 @@ The Apple Watch reported 49–64 minutes less sleep than Oura, Fitbit, and Garmi
 Deep sleep spread by a factor of two, and awakenings ran 12.6 per night on Apple Watch versus 2.1 on Fitbit.
 
 ![Sleep stage composition by device](/nightletter-app/assets/img/chart-composition.svg)
+
+### Did they call the same moment the same stage?
+
+Comparing totals can hide something. Two devices may report similar deep sleep overall yet place it at different times. So I cut each night into 30-second slices and counted how often two devices gave the same stage (awake, light, deep, REM) for the same slice. Only time that both devices recorded is compared.
+
+| Pair | Same stage for the same 30 seconds |
+|---|---|
+| Oura – Fitbit | 75% |
+| Fitbit – Apple Watch | 73% |
+| Oura – Apple Watch | 70% |
+| Oura – Garmin | 67% |
+| Fitbit – Garmin | 62% |
+| Garmin – Apple Watch | 59% |
+
+Seven in ten sounds decent, but more than half of each night is light sleep, so a good share of matches happen by chance — both simply saying "light". Taking that chance share out, agreement is mostly moderate, and pairs with Garmin came out lowest. Garmin only had stage data for 10 nights, though, so its sample is small.
+
+By stage, the difference was clear.
+
+- **Deep sleep and REM agreed fairly well.** Deep-sleep totals differed by up to a factor of two, but the stretches each device called deep mostly overlapped.
+- **Awake and light sleep agreed poorly.** A brief waking is "awake" to one device and "light sleep" to another — the same story as the awakening counts above (Apple Watch 12.6, Fitbit 2.1).
+
+One note: Oura writes its stages to Health Connect in 5-minute blocks, which puts it at a slight disadvantage in a 30-second comparison.
 
 ### Onset and wake times
 
