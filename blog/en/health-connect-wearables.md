@@ -1,0 +1,53 @@
+---
+layout: post
+title: "Reading sleep through Health Connect: each device gives you different data"
+date: 2026-12-21
+lang: en
+alt_url: /blog/ko/health-connect-wearables/
+description: "Twenty nights wearing an Oura Ring, Fitbit, Garmin, and Apple Watch at once. Total sleep differed by up to 64 minutes, and what each device writes to Health Connect differed just as much."
+permalink: /blog/en/health-connect-wearables/
+---
+
+These days I sleep wearing several devices at once: an Oura Ring, a Fitbit, a Garmin, and an Apple Watch.
+
+Building a sleep app made me more curious about how records land in Health Connect than about the measurements themselves. An app can only read what Health Connect was given.
+
+I compared December 1–20, split by source package name. The short version:
+
+**Raw measurements converge; the translation into sleep diverges. And how much each device writes to Health Connect varies a lot.**
+
+## Same night, different sleep
+
+The Apple Watch reported 49–64 minutes less sleep than Oura, Fitbit, and Garmin on the same nights. Those three stayed within 12 minutes of each other.
+
+Deep sleep was Oura 85, Garmin 82, Fitbit 64, Apple Watch 43 minutes — a twofold spread. Awakenings were 12.6 per night on Apple Watch versus 2.1 on Fitbit.
+
+The sensors aren't wrong; the algorithms translating signal into sleep differ. Heart rate sat at 59–62 bpm across devices, correlating at 0.95–0.99.
+
+## Which device is best through Health Connect?
+
+Fitbit gives the most. Over 410,000 heart-rate samples in 20 days, nearly one per second. It was also the only one writing skin temperature, and it logged the most exercise sessions (11). HRV, though, comes as a single nightly summary.
+
+Oura is strong on HRV: 1,677 RMSSD samples, so you can see how it moved through the night. Sleep stages are dense too. But heart rate is only 1,789 samples — a two-hundredth of Fitbit's — and steps arrive as one daily summary.
+
+Garmin sits in the middle: 6,342 heart-rate samples and reasonable sleep stages. But it writes no HRV to Health Connect at all. You can see HRV status in Garmin's own app; no other app can read it.
+
+The Apple Watch doesn't touch Health Connect. Nothing crosses to Android, so comparing it means exporting Apple Health data separately. Its staging is the most conservative about wakefulness, which is why its sleep totals run short.
+
+## The multi-device trap
+
+One more thing: wear several devices and your step count gets summed. Each device said 4,800–6,700 steps a day; the combined value was several times that.
+
+Simultaneous-wear data lies to you unless you split it by source. That's why Nightletter, the app I make, reads Health Connect records per source. (Full disclosure: I'm its developer.)
+
+## Wrapping up
+
+For an app reading sleep through Health Connect: Fitbit if you want breadth — heart rate, skin temperature, exercise; Oura if you want HRV trends; Garmin covers sleep and heart rate but leaves HRV empty.
+
+This is one person over 20 days, of course. It can't say which device is right — there's no polysomnography ground truth here. But the translations differ, and so does the data each device hands over.
+
+What do you measure your sleep with? If you've worn two at once, I'd love to hear how far apart they were.
+
+---
+
+*This post is a personal comparison, not medical advice. If you're worried about your sleep health, talk to a professional.*
