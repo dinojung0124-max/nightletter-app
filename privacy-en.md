@@ -1,6 +1,6 @@
 # Privacy policy (Nightletter)
 
-Last updated: 2026-12-18 · Contact: dinojung0124@gmail.com
+Last updated: 2026-12-24 · Contact: dinojung0124@gmail.com
 
 > This is an English translation. If it differs from the Korean original, the Korean original prevails.
 
@@ -69,7 +69,7 @@ The app cannot turn this permission on itself. It reads the records only if you 
 
 - What we read: which app was on screen and when (including the app's name and category), when you unlocked the phone, when the screen turned on and off, and the periods when the phone was switched off. To tell apart time you used the phone while walking, the app also looks at the steps this phone counted in Health Connect.
 - What we don't read: anything inside apps. No messages, searches, on-screen content, or taps.
-- What it's used for: to show the Phone use tab (your week's usage pattern) and the phone use row on the Sleep tab, and to choose sentences in last night's story (for example, leaving out the question about whether you looked at your phone before bed). There are no scores, and your sleep numbers don't change.
+- What it's used for: to show the Phone use tab (your week's usage pattern) and the phone use row on the Sleep tab, to count toward the sleep habit score, and to choose sentences in last night's story (for example, leaving out the question about whether you looked at your phone before bed). In the sleep habit score, use in the 30 minutes before you fall asleep, use that carries on after you fall asleep, and use during the night lower the score when it is high; on a night when none of these applies, the score can recover a little of what other deductions took off (up to 3 points). Measured sleep numbers such as sleep time, sleep stages, and heart rate don't change.
 - Where it's kept: only in the app's private storage on your device. Detailed records are deleted after 14 days, and night and day summaries after 180 days. Category changes you make for apps also stay on this phone.
 - Not shared: it is not sent to the operator, and it is not included in the AI doctor, export files, or Android cloud backup.
 - To delete or turn off: you can delete the records any time in Settings › Phone use › Delete phone record. If you turn off the permission in phone settings, the app stops reading. "Delete all my data" also deletes these records.
