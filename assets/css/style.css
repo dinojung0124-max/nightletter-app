@@ -21,3 +21,9 @@ th{background:#241f4a}
 .post-card p{color:var(--muted);margin:0}
 .site-footer{border-top:1px solid #2a2650;padding:26px 24px;color:var(--muted);font-size:14px;text-align:center}
 hr{border:none;border-top:1px solid #2a2650;margin:36px 0}
+.app-cta{background:var(--card);border:1px solid var(--accent);border-radius:16px;padding:22px 24px;margin:36px 0 0}
+.app-cta p{margin:0 0 12px;color:var(--muted)}
+.app-cta .app-cta-title{color:var(--text);font-size:19px;font-weight:700;margin-bottom:6px}
+.app-cta-btn{display:inline-block;background:var(--accent2);color:#0d1a17;font-weight:700;padding:11px 20px;border-radius:999px}
+.app-cta-btn:hover{text-decoration:none;filter:brightness(1.08)}
+.site-header nav a.nav-app{color:var(--accent2);font-weight:700}

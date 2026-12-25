@@ -5,6 +5,14 @@ layout: default
   <p class="post-meta">{{ page.date | date: "%Y-%m-%d" }}{% if page.lang == 'ko' %} · <a href="{{ page.alt_url | relative_url }}">English version</a>{% else %} · <a href="{{ page.alt_url | relative_url }}">한국어 버전</a>{% endif %}</p>
   <h1>{{ page.title }}</h1>
   {{ content }}
+  {% assign slug = page.url | split: '/' | last %}{% assign play = 'https://play.google.com/store/apps/details?id=app.nightletter&referrer=utm_source%3Dblog%26utm_medium%3D' | append: page.lang | append: '%26utm_campaign%3D' | append: slug %}
+  <div class="app-cta">
+    {% if page.lang == 'ko' %}<p class="app-cta-title">나잇레터를 써 보세요</p>
+    <p>워치·밴드가 헬스 커넥트에 남긴 수면 기록을 매일 아침 한 장의 글로 정리해 줘요. 분석은 내 폰 안에서 해요.</p>
+    <a class="app-cta-btn" href="{{ play }}">Google Play에서 받기</a>{% else %}<p class="app-cta-title">Try Nightletter</p>
+    <p>It turns the sleep your watch or band writes to Health Connect into a short note every morning. The analysis runs on your phone.</p>
+    <a class="app-cta-btn" href="{{ play }}">Get it on Google Play</a>{% endif %}
+  </div>
   <hr>
   <p class="disclaimer">{% if page.lang == 'ko' %}이 글은 Nightletter 개발자가 쓴 글입니다. 웨어러블 수면 데이터는 의료 진단이 아니며, 건강 문제가 있으면 전문가와 상담하세요.{% else %}Written by the developer of Nightletter. Wearable sleep data is not a medical diagnosis; consult a professional for health concerns.{% endif %}</p>
 </article>
