@@ -4,7 +4,7 @@ title: "One Night, Four Mornings: How Oura, Fitbit, Garmin — and Nightletter �
 date: 2026-12-14
 lang: en
 alt_url: /blog/ko/one-night-four-mornings/
-description: "I slept wearing an Oura Ring, a Fitbit and a Garmin for a week. Same nights, very different mornings — and why Nightletter tells a story instead of giving a score."
+description: "I slept wearing an Oura Ring, a Fitbit and a Garmin for a week. Same nights, very different mornings — and why Nightletter leads with a story and turns that story into its score."
 permalink: /blog/en/one-night-four-mornings/
 ---
 
@@ -36,17 +36,19 @@ Garmin stacks sleep score, Body Battery, HRV status, stress and training readine
 
 The tone is analytical and directive. For athletes that density is a feature; for someone who only wants sleep, mornings feel like reading a dashboard. In my week Garmin started sleep latest, ended it earliest, and gave the least REM. Conservative measurement plus a firm tone makes nights feel worse than they were.
 
-## Nightletter: a story instead of a score
+## Nightletter: the story first, the score from the story
 
-Nightletter does not produce a score. It writes the night as a short story: first the state of the night — a well-slept night, a fragmented night, a short night, an early waking — then two or three numbers compared with your usual, and finally one thing to try today.
+What Nightletter hands you first in the morning is not a score but a short story about the night: first the state of the night — a well-slept night, a fragmented night, a short night, an early waking — then two or three numbers compared with your usual, and finally one thing to try today.
 
 For example, last night in Oura's numbers:
 
 > Last night was longer and deeper than usual. You slept 8 hours 10 minutes with a generous 1 hour 50 minutes of deep sleep, though you were awake for 58 minutes during the night. Try keeping the 11 p.m. bedtime rhythm tonight.
 
+Nightletter does have scores — two of them. The **sleep habit score** looks at how long you slept, how far your bedtime and wake time drifted from your usual, naps, and phone use. The **recovery score** looks at how much HRV and sleeping heart rate worsened against your usual, and how unbroken the night was (it only appears with devices that hand over HRV). The point is that neither is a separate calculation. Each one counts up the same judgments that wrote the story — **the message, turned into a score**. If the story says "you fell asleep later than usual," that line is also what the score takes points off for, and under the score every deduction is listed with its reason. So the number and the words never disagree. There are no "good" or "poor" labels, and because the recovery score only subtracts for signals that got worse, 100 doesn't mean a perfect night — it means nothing got worse than your usual. The scores live in the history and trend views for watching the trend; the first thing you see in the morning is still the story.
+
 The design principles: never assert a cause ("stress made you sleep badly" becomes "may have carried into the night"); never praise a night that contains a warning signal, because false reassurance is the real risk; and run the analysis on-device with a deterministic rule engine — 75 rules judge the night and fill sentence templates with numbers, so the same input always produces the same letter. No LLM inventing text each morning.
 
-The weaknesses are clear too. With no hardware of its own, Nightletter depends on the quality of data arriving in Health Connect. And without a score, there is no instant "three points better than yesterday" comparison.
+The weaknesses are clear too. With no hardware of its own, Nightletter depends on the quality of data arriving in Health Connect. And the scores are only as accurate as the story: a line with no data is simply left out, and a night with no data gets no score.
 
 ## What user blogs actually say
 
@@ -62,9 +64,9 @@ All three devices are good at sleep-versus-wake and weaker at stages. Oura reach
 
 Researchers have a name for score obsession that worsens sleep: orthosomnia. In a 2018 experiment, people told (falsely) that they had slept badly felt sleepier and more fatigued all day, with no objective performance difference. The number shaped the day more than the night had.
 
-That is why Nightletter has no score. Packaging a measurement with 30-minute error bars as a precise 0–100 verdict lets the packaging run your morning. A sentence — "last night was like this, compared with your usual it looks like this, try this one thing today" — keeps the error as error and hands over only the action.
+That is why Nightletter doesn't lead with a score. Packaging a measurement with 30-minute error bars as a precise 0–100 verdict lets the packaging run your morning. So the morning opens with a sentence — "last night was like this, compared with your usual it looks like this, try this one thing today" — which keeps the error as error and hands over only the action. The score is just the tally of the judgments behind that sentence, and it always comes with its reasons, so no single number stands alone as a verdict.
 
-Scores are not bad in themselves: they are easy to share, easy to compare, and they build habits. The problem is when the score becomes the only language. A story has to work harder to earn the morning habit — and that, honestly, is the design challenge I am working on.
+Scores are not bad in themselves: they are easy to share, easy to compare, and they build habits. The problem is when the score becomes the only language. In Nightletter the score summarizes the story; it doesn't replace it. A story still has to work harder to earn the morning habit — which is why the scores are there, built from the same judgments as the story, alongside a check on whether you followed yesterday's guide.
 
 ## References
 
